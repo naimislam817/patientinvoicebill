@@ -1,0 +1,19 @@
+/* index.css - optional */
+body {
+  background: #f6f6f6;
+  margin: 0;
+  padding: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Print friendly layout */
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+  .container {
+    max-width: 100% !important;
+  }
+}
